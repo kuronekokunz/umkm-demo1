@@ -1,7 +1,7 @@
 export const SHOP = {
   name: "Cireng Isi by Anggel",
-  wa: "62859159712014",
-  phoneDisplay: "0859-1597-12014",
+  wa: "62123456789",
+  phoneDisplay: "0812-3456-7890",
   tiktok: "ownercireng_angell",
   // Demo: false = pesan tidak dikirim ke nomor owner, hanya ditampilkan sebagai contoh.
   // Ubah ke true setelah owner setuju dan nomor WhatsApp sudah dipastikan aktif.
